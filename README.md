@@ -1,6 +1,6 @@
 # 沙灘英雄排球
 
-**線上試玩：<https://sangokumosu.github.io/otter-volleyball/>**
+**線上試玩：<https://sangokumosu.github.io/beach-hero-volleyball/>**
 
 橫向沙灘排球對戰小遊戲。企鵝隊長和鐵罐機器人隔著球網對打，可以單人對戰 COM，也可以兩個人用同一台裝置對戰。
 
